@@ -26,6 +26,13 @@ Open **SprintTriage.xcodeproj** with Xcode 26 or later. Choose the **SprintTriag
 | Tap العربية | The layout mirrors. The reports and capacity stay the same. |
 | Restore Q01 and review | Approve the local ticket, inspect the saved steps and undo it to free the sprint slot. |
 
+### On an iPhone simulator
+
+<p align="center">
+  <img src="Docs/Plan.png" width="265" alt="English planning screen with a three-day VoiceOver fix and both cited feedback reports.">
+  <img src="Docs/Arabic.png" width="265" alt="Arabic right-to-left screen requesting missing evidence after capacity drops to one day.">
+</p>
+
 ## How the agent works
 
 - **Local rules** use a bilingual vocabulary and an explicit priority policy. This is the default on every device. It runs without a model or network connection.
