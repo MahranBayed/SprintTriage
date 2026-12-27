@@ -1,0 +1,21 @@
+name: SprintTriage checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: macos-26
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Test planner and approval
+        run: swift test
+      - name: Compare local planning and request frequency
+        run: swift run -c release triage-eval
+      - name: Build app, share extension and simulator tests
+        run: |
+          xcodebuild -project SprintTriage.xcodeproj -scheme SprintTriage \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO build-for-testing

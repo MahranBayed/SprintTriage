@@ -1,0 +1,670 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		06FB9A19398B81705AC22311 /* ShareViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FF5EDE5C3610C4EBEF7BA14 /* ShareViewController.swift */; };
+		22F8C8C428AEEC5D9DCC60E7 /* Copy.swift in Sources */ = {isa = PBXBuildFile; fileRef = ABC281C59270597D22ECE4C0 /* Copy.swift */; };
+		2356E9008044184C9A888647 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A69E76235ED3543D3055191C /* Foundation.framework */; };
+		39C6E6EB465C92B03A77401F /* SprintTriageUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56D52482F5B26E1D9017BC64 /* SprintTriageUITests.swift */; };
+		3EF456241910ABBA0C05069B /* TriageCore in Frameworks */ = {isa = PBXBuildFile; productRef = 608296E08C58D8C6FD1C8FEF /* TriageCore */; };
+		4EF525CEBE0693D77AB69FCE /* SprintTriageApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE335C8BF98585905D23C5FA /* SprintTriageApp.swift */; };
+		571B1C71F393CBD18802A872 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A69E76235ED3543D3055191C /* Foundation.framework */; };
+		5EF0197FF5B4F0F6512D15BA /* Workspace.swift in Sources */ = {isa = PBXBuildFile; fileRef = 703E703479D79028F73C60E6 /* Workspace.swift */; };
+		7E9465EF1B61CF99E39319B2 /* InboxBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C87FB662070CF6385EF1126D /* InboxBridge.swift */; };
+		849F0F8927FFD4F18E29A1A1 /* ReviewViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79B858D56E94B1A8B28E256E /* ReviewViews.swift */; };
+		A604DDF8D88E0C4A45FDCA13 /* ShareReport.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 334DEC5B9B27145FA4224DE8 /* ShareReport.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		A970B23657A9A3476F18DC6A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1974A0616546913BDB38CCD6 /* Assets.xcassets */; };
+		BC303A22F5E7766A1572431F /* InboxBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = C87FB662070CF6385EF1126D /* InboxBridge.swift */; };
+		BE1FFCEE74E8A3E3B2D62CF5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A69E76235ED3543D3055191C /* Foundation.framework */; };
+		DF9EEF50A4883708522B6C3A /* PlanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 812B3A0FAD764819203C3F10 /* PlanView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C1F370EFA54613405AE4A0CB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2DD41A935DBC9EFE7C3AC4EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0BD40463D6F4EF1F32B7619F;
+			remoteInfo = SprintTriage;
+		};
+		EA015AA429F43378B0ECCA99 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 2DD41A935DBC9EFE7C3AC4EE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0D60BC08AA0F40A37C4375A8;
+			remoteInfo = ShareReport;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		30B82C23ACFD8DBEDC73277C /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A604DDF8D88E0C4A45FDCA13 /* ShareReport.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		185FB5007AE46C1754884012 /* SprintTriage.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = SprintTriage.entitlements; sourceTree = "<group>"; };
+		1974A0616546913BDB38CCD6 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2FF5EDE5C3610C4EBEF7BA14 /* ShareViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ShareViewController.swift; sourceTree = "<group>"; };
+		334DEC5B9B27145FA4224DE8 /* ShareReport.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShareReport.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		56D52482F5B26E1D9017BC64 /* SprintTriageUITests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SprintTriageUITests.swift; sourceTree = "<group>"; };
+		703E703479D79028F73C60E6 /* Workspace.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Workspace.swift; sourceTree = "<group>"; };
+		79B858D56E94B1A8B28E256E /* ReviewViews.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReviewViews.swift; sourceTree = "<group>"; };
+		812B3A0FAD764819203C3F10 /* PlanView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PlanView.swift; sourceTree = "<group>"; };
+		9F9266A2A073D22FBCE41E50 /* SprintTriage.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SprintTriage.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A69E76235ED3543D3055191C /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		ABC281C59270597D22ECE4C0 /* Copy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Copy.swift; sourceTree = "<group>"; };
+		BE335C8BF98585905D23C5FA /* SprintTriageApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SprintTriageApp.swift; sourceTree = "<group>"; };
+		BE3CF578C166B9103AFCA753 /* SprintTriageUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SprintTriageUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C87FB662070CF6385EF1126D /* InboxBridge.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InboxBridge.swift; sourceTree = "<group>"; };
+		E2063D53F4B71B470B30F673 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A242AC2BCEEA89DD146BD961 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BE1FFCEE74E8A3E3B2D62CF5 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D7D943E8350AEE8C1B8340DB /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2356E9008044184C9A888647 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EAF3E886458BB55FA300B970 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				571B1C71F393CBD18802A872 /* Foundation.framework in Frameworks */,
+				3EF456241910ABBA0C05069B /* TriageCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0F049079DFBC81243B25C4A4 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				56D52482F5B26E1D9017BC64 /* SprintTriageUITests.swift */,
+			);
+			name = UITests;
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		1621F917965FC2101680445C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				1974A0616546913BDB38CCD6 /* Assets.xcassets */,
+				ABC281C59270597D22ECE4C0 /* Copy.swift */,
+				812B3A0FAD764819203C3F10 /* PlanView.swift */,
+				79B858D56E94B1A8B28E256E /* ReviewViews.swift */,
+				BE335C8BF98585905D23C5FA /* SprintTriageApp.swift */,
+				703E703479D79028F73C60E6 /* Workspace.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		18E862A25EB1C5CAF32DF216 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9F9266A2A073D22FBCE41E50 /* SprintTriage.app */,
+				334DEC5B9B27145FA4224DE8 /* ShareReport.appex */,
+				BE3CF578C166B9103AFCA753 /* SprintTriageUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		2E01EAAEA4CEA006E2D9D001 = {
+			isa = PBXGroup;
+			children = (
+				18E862A25EB1C5CAF32DF216 /* Products */,
+				A313BD989833B83F71EDF801 /* Frameworks */,
+				1621F917965FC2101680445C /* App */,
+				0F049079DFBC81243B25C4A4 /* UITests */,
+				385D44EA227DEEF770949F45 /* ShareExtension */,
+				83E03091280BD86ECB3F43D0 /* Shared */,
+			);
+			sourceTree = "<group>";
+		};
+		385D44EA227DEEF770949F45 /* ShareExtension */ = {
+			isa = PBXGroup;
+			children = (
+				E2063D53F4B71B470B30F673 /* Info.plist */,
+				2FF5EDE5C3610C4EBEF7BA14 /* ShareViewController.swift */,
+			);
+			name = ShareExtension;
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		56D0361967DB47B796F3058B /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				A69E76235ED3543D3055191C /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		83E03091280BD86ECB3F43D0 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				C87FB662070CF6385EF1126D /* InboxBridge.swift */,
+				185FB5007AE46C1754884012 /* SprintTriage.entitlements */,
+			);
+			name = Shared;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		A313BD989833B83F71EDF801 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				56D0361967DB47B796F3058B /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0BD40463D6F4EF1F32B7619F /* SprintTriage */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7B529DD512D41BC9B60D7C52 /* Build configuration list for PBXNativeTarget "SprintTriage" */;
+			buildPhases = (
+				B56EBF9C7CA9D71637CC4368 /* Sources */,
+				EAF3E886458BB55FA300B970 /* Frameworks */,
+				3072AF2658D86B51CDDD5964 /* Resources */,
+				30B82C23ACFD8DBEDC73277C /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				DF77CE68AF04A8C862A80887 /* PBXTargetDependency */,
+			);
+			name = SprintTriage;
+			packageProductDependencies = (
+				608296E08C58D8C6FD1C8FEF /* TriageCore */,
+			);
+			productName = SprintTriage;
+			productReference = 9F9266A2A073D22FBCE41E50 /* SprintTriage.app */;
+			productType = "com.apple.product-type.application";
+		};
+		0D60BC08AA0F40A37C4375A8 /* ShareReport */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4D7B26ABFCD30DA056FF4952 /* Build configuration list for PBXNativeTarget "ShareReport" */;
+			buildPhases = (
+				6F43D02FD691AD8B244D9F8F /* Sources */,
+				A242AC2BCEEA89DD146BD961 /* Frameworks */,
+				CF4260F7F7535D7D52441CF9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ShareReport;
+			productName = ShareReport;
+			productReference = 334DEC5B9B27145FA4224DE8 /* ShareReport.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AE86D9B042E21D87F2CBB461 /* SprintTriageUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 35533E487547F474D65BD5D5 /* Build configuration list for PBXNativeTarget "SprintTriageUITests" */;
+			buildPhases = (
+				C560332C9490A5B1D1530193 /* Sources */,
+				D7D943E8350AEE8C1B8340DB /* Frameworks */,
+				8728BCDC62C8077A0C9B4701 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				2844148578DE1BC93C47A315 /* PBXTargetDependency */,
+			);
+			name = SprintTriageUITests;
+			productName = SprintTriageUITests;
+			productReference = BE3CF578C166B9103AFCA753 /* SprintTriageUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		2DD41A935DBC9EFE7C3AC4EE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 325B8C4949F67A4FCC169224 /* Build configuration list for PBXProject "SprintTriage" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 2E01EAAEA4CEA006E2D9D001;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				5D8C65D1141F18F226A7E6E9 /* XCLocalSwiftPackageReference "." */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 18E862A25EB1C5CAF32DF216 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0BD40463D6F4EF1F32B7619F /* SprintTriage */,
+				0D60BC08AA0F40A37C4375A8 /* ShareReport */,
+				AE86D9B042E21D87F2CBB461 /* SprintTriageUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3072AF2658D86B51CDDD5964 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A970B23657A9A3476F18DC6A /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8728BCDC62C8077A0C9B4701 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF4260F7F7535D7D52441CF9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F43D02FD691AD8B244D9F8F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				06FB9A19398B81705AC22311 /* ShareViewController.swift in Sources */,
+				BC303A22F5E7766A1572431F /* InboxBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B56EBF9C7CA9D71637CC4368 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				22F8C8C428AEEC5D9DCC60E7 /* Copy.swift in Sources */,
+				DF9EEF50A4883708522B6C3A /* PlanView.swift in Sources */,
+				849F0F8927FFD4F18E29A1A1 /* ReviewViews.swift in Sources */,
+				4EF525CEBE0693D77AB69FCE /* SprintTriageApp.swift in Sources */,
+				5EF0197FF5B4F0F6512D15BA /* Workspace.swift in Sources */,
+				7E9465EF1B61CF99E39319B2 /* InboxBridge.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C560332C9490A5B1D1530193 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39C6E6EB465C92B03A77401F /* SprintTriageUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		2844148578DE1BC93C47A315 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = SprintTriage;
+			target = 0BD40463D6F4EF1F32B7619F /* SprintTriage */;
+			targetProxy = C1F370EFA54613405AE4A0CB /* PBXContainerItemProxy */;
+		};
+		DF77CE68AF04A8C862A80887 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ShareReport;
+			target = 0D60BC08AA0F40A37C4375A8 /* ShareReport */;
+			targetProxy = EA015AA429F43378B0ECCA99 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3F56380EEFDF76BD4DA08A64 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		4B4C59B2B48AA44489A62E82 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/SprintTriage.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SprintTriage;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriage;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		639640D0B78AE7A08D7E4D3D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriageUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SprintTriage;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		91A3B47BF8A0503EF5E6DB90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B41D9C71DA14DEA98F3199C1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/SprintTriage.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriage.ShareReport;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		B9B79C517A4DAC21CE595286 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/SprintTriage.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ShareExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriage.ShareReport;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BB87B94769F0EA8CA30AA4E1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Shared/SprintTriage.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = SprintTriage;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriage;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DFCC80FC1F2808EA8867488A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = io.github.MahranBayed.SprintTriageUITests;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SprintTriage;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		325B8C4949F67A4FCC169224 /* Build configuration list for PBXProject "SprintTriage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91A3B47BF8A0503EF5E6DB90 /* Debug */,
+				3F56380EEFDF76BD4DA08A64 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		35533E487547F474D65BD5D5 /* Build configuration list for PBXNativeTarget "SprintTriageUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				639640D0B78AE7A08D7E4D3D /* Release */,
+				DFCC80FC1F2808EA8867488A /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4D7B26ABFCD30DA056FF4952 /* Build configuration list for PBXNativeTarget "ShareReport" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9B79C517A4DAC21CE595286 /* Release */,
+				B41D9C71DA14DEA98F3199C1 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7B529DD512D41BC9B60D7C52 /* Build configuration list for PBXNativeTarget "SprintTriage" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BB87B94769F0EA8CA30AA4E1 /* Release */,
+				4B4C59B2B48AA44489A62E82 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		5D8C65D1141F18F226A7E6E9 /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		608296E08C58D8C6FD1C8FEF /* TriageCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TriageCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 2DD41A935DBC9EFE7C3AC4EE /* Project object */;
+}
